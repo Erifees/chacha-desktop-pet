@@ -7,6 +7,47 @@
 **Electron + 纯 Canvas 手绘像素帧**，没有前端框架、没有网络请求、没有账号体系，所有数据都存在本地。
 
 
+## 📸 效果预览
+
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 45 35" src="https://github.com/user-attachments/assets/2d705607-1a30-42b9-9877-0d5cdca63c52" />
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 41 16" src="https://github.com/user-attachments/assets/2bd5870c-0d98-412b-b5ac-905f8dd6b492" />
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 55" src="https://github.com/user-attachments/assets/93938090-2eab-41e7-b2df-9187141b6087" />
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 38" src="https://github.com/user-attachments/assets/4beedf37-0d85-485b-b888-0e4a21e05776" />
+
+
+
+
+
+
+
+<img width="200" height="200" alt="4" src="https://github.com/user-attachments/assets/8fd2017a-7356-489d-b3af-8f3245e28784" />
+<img width="200" height="200" alt="3" src="https://github.com/user-attachments/assets/2b21d3ec-025c-4988-aee0-64bd945535ce" />
+<img width="200" height="200" alt="2" src="https://github.com/user-attachments/assets/786aea66-9099-4cf7-834b-f4c698e32b9d" />
+<img width="200" height="200" alt="1" src="https://github.com/user-attachments/assets/2713cce0-f04a-4e34-ad4e-c0bbfb923aef" />
+
+
+
+
+
+## 📦 下载安装包（跟我一样的普通用户）
+
+不想折腾代码的，直接去 **[Releases](../../releases)** 下载：
+
+| 系统 | 下载 |
+|------|------|
+| macOS（Apple 芯片 M 系列） | `叉叉-1.0.0-macOS-arm64.dmg` ／ `.zip` |
+| macOS（Intel） | `叉叉-1.0.0-macOS-x64.dmg` ／ `.zip` |
+| Windows（安装版） | `叉叉-1.0.0-windows-x64-Setup.exe` |
+| Windows（便携版，解压即用） | `叉叉-1.0.0-windows-x64-portable.zip` |
+
+安装包不进仓库（单个 90～130MB，会超过 git 限制），只挂在 Releases 里；`SHA256SUMS.txt` 可用来校验下载是否完整。
+
+> ⚠️ macOS 首次打开若提示"无法验证开发者"，请在「系统设置 → 隐私与安全性」里点"仍要打开"。
+> ⚠️ Windows 安装包未做代码签名，SmartScreen 可能提示"Windows 已保护你的电脑"，点"更多信息 → 仍要运行"。
+
+
+
+
 ## 特性
 
 - **像素动画状态机**：10 个状态（idle / blink / tap / notify / edge / typing / tune / load / charge / crash），由 spec 驱动，帧率和循环都在配置里
@@ -124,37 +165,6 @@ Electron 37 · TypeScript 5.8 · Webpack 5 · Electron Forge 7 · 原生 Canvas 
 本项目基于 **[MIT License](LICENSE)** 开源。
 
 
-## 📸 效果预览
-
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 45 35" src="https://github.com/user-attachments/assets/2d705607-1a30-42b9-9877-0d5cdca63c52" />
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 41 16" src="https://github.com/user-attachments/assets/2bd5870c-0d98-412b-b5ac-905f8dd6b492" />
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 55" src="https://github.com/user-attachments/assets/93938090-2eab-41e7-b2df-9187141b6087" />
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 38" src="https://github.com/user-attachments/assets/4beedf37-0d85-485b-b888-0e4a21e05776" />
-
-<img width="200" height="200" alt="4" src="https://github.com/user-attachments/assets/8fd2017a-7356-489d-b3af-8f3245e28784" />
-<img width="200" height="200" alt="3" src="https://github.com/user-attachments/assets/2b21d3ec-025c-4988-aee0-64bd945535ce" />
-<img width="200" height="200" alt="2" src="https://github.com/user-attachments/assets/786aea66-9099-4cf7-834b-f4c698e32b9d" />
-<img width="200" height="200" alt="1" src="https://github.com/user-attachments/assets/2713cce0-f04a-4e34-ad4e-c0bbfb923aef" />
-
-
-
-
-
-## 📦 下载安装包（跟我一样的普通用户）
-
-不想折腾代码的，直接去 **[Releases](../../releases)** 下载：
-
-| 系统 | 下载 |
-|------|------|
-| macOS（Apple 芯片 M 系列） | `叉叉-1.0.0-macOS-arm64.dmg` ／ `.zip` |
-| macOS（Intel） | `叉叉-1.0.0-macOS-x64.dmg` ／ `.zip` |
-| Windows（安装版） | `叉叉-1.0.0-windows-x64-Setup.exe` |
-| Windows（便携版，解压即用） | `叉叉-1.0.0-windows-x64-portable.zip` |
-
-安装包不进仓库（单个 90～130MB，会超过 git 限制），只挂在 Releases 里；`SHA256SUMS.txt` 可用来校验下载是否完整。
-
-> ⚠️ macOS 首次打开若提示"无法验证开发者"，请在「系统设置 → 隐私与安全性」里点"仍要打开"。
-> ⚠️ Windows 安装包未做代码签名，SmartScreen 可能提示"Windows 已保护你的电脑"，点"更多信息 → 仍要运行"。
 
 
 
