@@ -1,0 +1,23 @@
+# 统一换行，避免 Windows 贡献者把文件改成 CRLF 产生整文件 diff
+* text=auto eol=lf
+
+# 像素素材与应用图标：二进制，禁止任何换行/编码转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.icns binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+
+# 安装包产物（正常不会入库，兜底）
+*.zip binary
+*.dmg binary
+*.exe binary
+
+# GitHub 语言统计：锁文件不参与
+package-lock.json linguist-generated=true -diff
