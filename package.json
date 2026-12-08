@@ -1,0 +1,63 @@
+{
+  "name": "chacha-desktop-pet",
+  "productName": "叉叉",
+  "version": "1.0.0",
+  "description": "8-bit 像素叉车桌面宠物：Electron + 纯 Canvas，无框架、无网络依赖",
+  "main": ".webpack/main",
+  "private": true,
+  "scripts": {
+    "prestart": "node tools/qa-assets.mjs",
+    "start": "electron-forge start",
+    "dev": "npm start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "check": "tsc --noEmit && node tools/validate-spec.mjs && node tools/validate-asset-links.mjs && node tools/qa-ui.mjs && node tools/qa-experience.mjs && node tools/qa-assets.mjs",
+    "test": "tsx --test tests/unit/state-machine.test.ts tests/unit/persistence.test.ts tests/unit/drag.test.ts tests/unit/typing-listener.test.ts tests/unit/experience.test.ts tests/unit/forklift-rig.test.ts",
+    "qa:assets": "node tools/qa-assets.mjs",
+    "qa:ui": "node tools/qa-ui.mjs",
+    "qa:experience": "node tools/qa-experience.mjs"
+  },
+  "author": "Chacha Desktop Pet contributors",
+  "license": "MIT",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.9.0",
+    "@electron-forge/maker-dmg": "^7.9.0",
+    "@electron-forge/maker-squirrel": "^7.9.0",
+    "@electron-forge/maker-zip": "^7.9.0",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.9.0",
+    "@electron-forge/plugin-fuses": "^7.9.0",
+    "@electron-forge/plugin-webpack": "^7.9.0",
+    "@electron/fuses": "^1.8.0",
+    "@types/node": "^22.15.0",
+    "css-loader": "^7.1.2",
+    "electron": "37.10.3",
+    "mini-css-extract-plugin": "^2.9.2",
+    "sharp": "^0.34.3",
+    "ts-loader": "^9.5.2",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "webpack": "^5.99.9"
+  },
+  "optionalDependencies": {
+    "uiohook-napi": "^1.5.5"
+  },
+  "homepage": "https://github.com/Erifees/chacha-desktop-pet#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Erifees/chacha-desktop-pet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Erifees/chacha-desktop-pet/issues"
+  },
+  "keywords": [
+    "electron",
+    "desktop-pet",
+    "pixel-art",
+    "8bit",
+    "canvas",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=20 <25"
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 5,
+  "app": {
+    "name": "叉叉",
+    "appId": "com.chacha.pet",
+    "version": "1.0.0",
+    "language": "zh-CN"
+  },
+  "targets": {
+    "windows": {
+      "enabled": true,
+      "arch": "x64"
+    },
+    "macos": {
+      "enabled": true,
+      "arch": "current"
+    }
+  },
+  "character": {
+    "inputType": "single-image",
+    "coreAsset": "core-ip/core-ip.png",
+    "displayName": "叉叉",
+    "archetype": "object",
+    "personality": [
+      "憨厚",
+      "干活上头",
+      "有点较劲"
+    ],
+    "preserveTraits": [
+      "红色车身",
+      "黑色门架与货叉",
+      "蓝色方形料框",
+      "8bit 像素颗粒感"
+    ],
+    "style": "preserve",
+    "mirrorSafe": true
+  },
+  "assetPipeline": {
+    "backgroundMode": "semantic-cutout",
+    "segmentationBackend": "auto",
+    "subjectKind": "illustration",
+    "generationBackground": "transparent-grid",
+    "backgroundTolerance": 28,
+    "edgeFeather": 12,
+    "safeMargin": 24,
+    "targetOccupancy": 0.78
+  },
+  "experience": {
+    "theme": {
+      "primary": "#D63A2C",
+      "accent": "#2B6ED6",
+      "background": "#FFF4EF",
+      "surface": "#FFFFFF",
+      "text": "#241A18",
+      "muted": "#8A736C",
+      "cornerRadius": 24
+    },
+    "petSizing": {
+      "baseWindowPx": 208,
+      "defaultScale": 1
+    },
+    "interactions": [
+      {
+        "id": "tune-fork",
+        "emoji": "⚙️",
+        "label": "校准货叉",
+        "stateId": "tune",
+        "durationMs": 1600,
+        "affectionGain": 3,
+        "feedback": [
+          "货叉行程校准好了",
+          "高度对上了，稳"
+        ]
+      },
+      {
+        "id": "load-cargo",
+        "emoji": "📦",
+        "label": "装一箱货",
+        "stateId": "load",
+        "durationMs": 1700,
+        "affectionGain": 4,
+        "feedback": [
+          "这箱货码得整整齐齐",
+          "料框装满，走起"
+        ]
+      },
+      {
+        "id": "charge-battery",
+        "emoji": "🔋",
+        "label": "充电回血",
+        "stateId": "charge",
+        "durationMs": 1800,
+        "affectionGain": 5,
+        "feedback": [
+          "电量回来了，接着干",
+          "满电的叉车最精神"
+        ]
+      }
+    ]
+  },
+  "motion": {
+    "breathing": {
+      "enabled": true,
+      "periodMs": 3400,
+      "scaleX": 0.008,
+      "scaleY": 0.016
+    },
+    "squashStretch": {
+      "enabled": true,
+      "durationMs": 320,
+      "intensity": 0.07
+    },
+    "idleIntervalMs": {
+      "min": 8000,
+      "max": 14000
+    }
+  },
+  "features": {
+    "transparentWindow": true,
+    "drag": true,
+    "tray": true,
+    "edgeSnap": true,
+    "reminders": true,
+    "interactions": true,
+    "relationship": true,
+    "filePocket": false,
+    "dashboard": true,
+    "typingReaction": true,
+    "autonomousMovement": false
+  },
+  "states": [
+    {
+      "id": "idle",
+      "triggers": [
+        "app:start",
+        "ambient:idle"
+      ],
+      "frames": [
+        "idle-01.png",
+        "idle-02.png",
+        "idle-03.png",
+        "idle-04.png"
+      ],
+      "frameDurationMs": 760,
+      "loop": true,
+      "priority": 10,
+      "interrupt": "resume",
+      "cooldownMs": 0,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "blink",
+      "triggers": [
+        "ambient:blink"
+      ],
+      "frames": [
+        "blink-01.png",
+        "blink-02.png",
+        "blink-03.png",
+        "blink-04.png",
+        "blink-05.png"
+      ],
+      "frameDurationMs": 80,
+      "loop": false,
+      "priority": 30,
+      "interrupt": "restart",
+      "cooldownMs": 2600,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "tap",
+      "triggers": [
+        "pointer:tap"
+      ],
+      "frames": [
+        "tap-01.png",
+        "tap-02.png",
+        "tap-03.png",
+        "tap-04.png",
+        "tap-05.png"
+      ],
+      "frameDurationMs": 100,
+      "loop": false,
+      "priority": 70,
+      "interrupt": "restart",
+      "cooldownMs": 300,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "notify",
+      "triggers": [
+        "reminder:due"
+      ],
+      "frames": [
+        "notify-01.png",
+        "notify-02.png",
+        "notify-03.png",
+        "notify-04.png",
+        "notify-05.png"
+      ],
+      "frameDurationMs": 120,
+      "loop": false,
+      "priority": 95,
+      "interrupt": "restart",
+      "cooldownMs": 800,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "edge",
+      "triggers": [
+        "window:edge-snap"
+      ],
+      "frames": [
+        "edge-01.png",
+        "edge-02.png",
+        "edge-03.png",
+        "edge-04.png",
+        "edge-05.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": false,
+      "priority": 55,
+      "interrupt": "resume",
+      "cooldownMs": 1800,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "typing",
+      "triggers": [
+        "typing:activity"
+      ],
+      "frames": [
+        "typing-01.png",
+        "typing-02.png",
+        "typing-03.png",
+        "typing-04.png",
+        "typing-05.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "priority": 60,
+      "interrupt": "restart",
+      "cooldownMs": 80,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "tune",
+      "triggers": [
+        "interaction:tune-fork"
+      ],
+      "frames": [
+        "tune-01.png",
+        "tune-02.png",
+        "tune-03.png",
+        "tune-04.png",
+        "tune-05.png"
+      ],
+      "frameDurationMs": 120,
+      "loop": false,
+      "priority": 85,
+      "interrupt": "restart",
+      "cooldownMs": 400,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "load",
+      "triggers": [
+        "interaction:load-cargo"
+      ],
+      "frames": [
+        "load-01.png",
+        "load-02.png",
+        "load-03.png",
+        "load-04.png",
+        "load-05.png"
+      ],
+      "frameDurationMs": 130,
+      "loop": false,
+      "priority": 85,
+      "interrupt": "restart",
+      "cooldownMs": 400,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "charge",
+      "triggers": [
+        "interaction:charge-battery"
+      ],
+      "frames": [
+        "charge-01.png",
+        "charge-02.png",
+        "charge-03.png",
+        "charge-04.png",
+        "charge-05.png"
+      ],
+      "frameDurationMs": 130,
+      "loop": false,
+      "priority": 85,
+      "interrupt": "restart",
+      "cooldownMs": 400,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "crash",
+      "triggers": [
+        "ambient:random"
+      ],
+      "frames": [
+        "crash-01.png",
+        "crash-02.png",
+        "crash-03.png",
+        "crash-04.png",
+        "crash-05.png",
+        "crash-06.png"
+      ],
+      "frameDurationMs": 90,
+      "loop": false,
+      "priority": 92,
+      "interrupt": "restart",
+      "cooldownMs": 6000,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    }
+  ],
+  "storage": {
+    "userData": "app-user-data",
+    "filePocket": "documents-app-name"
+  },
+  "build": {
+    "windows": {
+      "arch": "x64",
+      "installer": "squirrel",
+      "portable": "zip"
+    },
+    "macos": {
+      "arch": "current",
+      "diskImage": "dmg",
+      "portable": "zip"
+    },
+    "timeoutMinutes": 20,
+    "unsigned": true
+  }
+}
