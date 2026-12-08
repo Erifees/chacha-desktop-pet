@@ -126,10 +126,15 @@ Electron 37 · TypeScript 5.8 · Webpack 5 · Electron Forge 7 · 原生 Canvas 
 
 ## 📸 效果预览
 
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 45 35" src="https://github.com/user-attachments/assets/5791a05a-7703-4948-bc6c-b13a6d0fa887" />
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 41 16" src="https://github.com/user-attachments/assets/637b9b20-0c9d-4fee-b781-0bf0fe31529d" />
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 55" src="https://github.com/user-attachments/assets/152324c9-57d8-49f3-a511-eabfbc6a6ffc" />
-<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 38" src="https://github.com/user-attachments/assets/ceab7065-ec75-4454-8b26-74ba0f38e2bb" />
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 45 35" src="https://github.com/user-attachments/assets/2d705607-1a30-42b9-9877-0d5cdca63c52" />
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 41 16" src="https://github.com/user-attachments/assets/2bd5870c-0d98-412b-b5ac-905f8dd6b492" />
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 55" src="https://github.com/user-attachments/assets/93938090-2eab-41e7-b2df-9187141b6087" />
+<img width="100" height="100" alt="Screenshot 2026-12-07 at 14 40 38" src="https://github.com/user-attachments/assets/4beedf37-0d85-485b-b888-0e4a21e05776" />
+<img width="200" height="200" alt="4" src="https://github.com/user-attachments/assets/8fd2017a-7356-489d-b3af-8f3245e28784" />
+<img width="200" height="200" alt="3" src="https://github.com/user-attachments/assets/2b21d3ec-025c-4988-aee0-64bd945535ce" />
+<img width="200" height="200" alt="2" src="https://github.com/user-attachments/assets/786aea66-9099-4cf7-834b-f4c698e32b9d" />
+<img width="200" height="200" alt="1" src="https://github.com/user-attachments/assets/2713cce0-f04a-4e34-ad4e-c0bbfb923aef" />
+
 
 
 
